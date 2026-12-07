@@ -1,0 +1,282 @@
+[
+  {
+    "disputa_id": "DSP0001",
+    "pedido_id": "PED00001",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 375.5
+  },
+  {
+    "disputa_id": "DSP0002",
+    "pedido_id": "PED00002",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 318.15
+  },
+  {
+    "disputa_id": "DSP0003",
+    "pedido_id": "PED00003",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 209.92
+  },
+  {
+    "disputa_id": "DSP0004",
+    "pedido_id": "PED00004",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 376.69
+  },
+  {
+    "disputa_id": "DSP0005",
+    "pedido_id": "PED00005",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 764.59
+  },
+  {
+    "disputa_id": "DSP0006",
+    "pedido_id": "PED00006",
+    "adquirente": "Adquirente B",
+    "motivo": "Mercadoria não recebida",
+    "valor": 698.32
+  },
+  {
+    "disputa_id": "DSP0007",
+    "pedido_id": "PED00007",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 616.85
+  },
+  {
+    "disputa_id": "DSP0008",
+    "pedido_id": "PED00008",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 249.67
+  },
+  {
+    "disputa_id": "DSP0009",
+    "pedido_id": "PED00009",
+    "adquirente": "Adquirente C",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 196.25
+  },
+  {
+    "disputa_id": "DSP0010",
+    "pedido_id": "PED00010",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 279.75
+  },
+  {
+    "disputa_id": "DSP0011",
+    "pedido_id": "PED00011",
+    "adquirente": "Adquirente C",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 747.47
+  },
+  {
+    "disputa_id": "DSP0012",
+    "pedido_id": "PED00012",
+    "adquirente": "Adquirente B",
+    "motivo": "Mercadoria não recebida",
+    "valor": 521.26
+  },
+  {
+    "disputa_id": "DSP0013",
+    "pedido_id": "PED00013",
+    "adquirente": "Adquirente A",
+    "motivo": "Mercadoria não recebida",
+    "valor": 598.02
+  },
+  {
+    "disputa_id": "DSP0014",
+    "pedido_id": "PED00014",
+    "adquirente": "Adquirente B",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 786.37
+  },
+  {
+    "disputa_id": "DSP0015",
+    "pedido_id": "PED00015",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 870.64
+  },
+  {
+    "disputa_id": "DSP0016",
+    "pedido_id": "PED00016",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 764.99
+  },
+  {
+    "disputa_id": "DSP0017",
+    "pedido_id": "PED00017",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 377.53
+  },
+  {
+    "disputa_id": "DSP0018",
+    "pedido_id": "PED00018",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 284.41
+  },
+  {
+    "disputa_id": "DSP0019",
+    "pedido_id": "PED00019",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 593.3
+  },
+  {
+    "disputa_id": "DSP0020",
+    "pedido_id": "PED00020",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 297.37
+  },
+  {
+    "disputa_id": "DSP0021",
+    "pedido_id": "PED00021",
+    "adquirente": "Adquirente A",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 633.0
+  },
+  {
+    "disputa_id": "DSP0022",
+    "pedido_id": "PED00022",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 174.83
+  },
+  {
+    "disputa_id": "DSP0023",
+    "pedido_id": "PED00023",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 307.83
+  },
+  {
+    "disputa_id": "DSP0024",
+    "pedido_id": "PED00024",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 35.58
+  },
+  {
+    "disputa_id": "DSP0025",
+    "pedido_id": "PED00025",
+    "adquirente": "Adquirente B",
+    "motivo": "Mercadoria não recebida",
+    "valor": 392.56
+  },
+  {
+    "disputa_id": "DSP0026",
+    "pedido_id": "PED00026",
+    "adquirente": "Adquirente B",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 575.99
+  },
+  {
+    "disputa_id": "DSP0027",
+    "pedido_id": "PED00027",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 242.6
+  },
+  {
+    "disputa_id": "DSP0028",
+    "pedido_id": "PED00028",
+    "adquirente": "Adquirente A",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 531.03
+  },
+  {
+    "disputa_id": "DSP0029",
+    "pedido_id": "PED00029",
+    "adquirente": "Adquirente A",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 149.01
+  },
+  {
+    "disputa_id": "DSP0030",
+    "pedido_id": "PED00030",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 638.7
+  },
+  {
+    "disputa_id": "DSP0031",
+    "pedido_id": "PED00031",
+    "adquirente": "Adquirente B",
+    "motivo": "Mercadoria não recebida",
+    "valor": 309.44
+  },
+  {
+    "disputa_id": "DSP0032",
+    "pedido_id": "PED00032",
+    "adquirente": "Adquirente A",
+    "motivo": "Produto diferente do anunciado",
+    "valor": 541.06
+  },
+  {
+    "disputa_id": "DSP0033",
+    "pedido_id": "PED00033",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 129.32
+  },
+  {
+    "disputa_id": "DSP0034",
+    "pedido_id": "PED00034",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 832.52
+  },
+  {
+    "disputa_id": "DSP0035",
+    "pedido_id": "PED00035",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 182.32
+  },
+  {
+    "disputa_id": "DSP0036",
+    "pedido_id": "PED00036",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 766.64
+  },
+  {
+    "disputa_id": "DSP0037",
+    "pedido_id": "PED00037",
+    "adquirente": "Adquirente A",
+    "motivo": "Mercadoria não recebida",
+    "valor": 470.95
+  },
+  {
+    "disputa_id": "DSP0038",
+    "pedido_id": "PED00038",
+    "adquirente": "Adquirente B",
+    "motivo": "Fraude - transação não reconhecida",
+    "valor": 349.59
+  },
+  {
+    "disputa_id": "DSP0039",
+    "pedido_id": "PED00039",
+    "adquirente": "Adquirente B",
+    "motivo": "Mercadoria não recebida",
+    "valor": 639.55
+  },
+  {
+    "disputa_id": "DSP0040",
+    "pedido_id": "PED00040",
+    "adquirente": "Adquirente C",
+    "motivo": "Mercadoria não recebida",
+    "valor": 209.44
+  }
+]

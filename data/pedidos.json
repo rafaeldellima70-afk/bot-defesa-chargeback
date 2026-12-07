@@ -1,0 +1,981 @@
+{
+  "PED00001": {
+    "total": 375.5,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-962270",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 28,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00002": {
+    "total": 318.15,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-660264",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 26,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00003": {
+    "total": 209.92,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-546085",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 80,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      91,
+      91,
+      90
+    ]
+  },
+  "PED00004": {
+    "total": 376.69,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-282593",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 27,
+    "chargebacks_anteriores": 1,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      91,
+      90,
+      90,
+      90,
+      91,
+      90,
+      90,
+      90,
+      90,
+      91
+    ]
+  },
+  "PED00005": {
+    "total": 764.59,
+    "reembolsado": 229.38,
+    "data_reembolso": "2026-05-10",
+    "nota_fiscal": "NF-953214",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 24,
+    "chargebacks_anteriores": 1,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      91,
+      91,
+      91,
+      91,
+      91,
+      91
+    ]
+  },
+  "PED00006": {
+    "total": 698.32,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-551854",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 85,
+    "chargebacks_anteriores": 1,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      70,
+      98,
+      70,
+      95,
+      70,
+      95,
+      95,
+      91,
+      95,
+      98,
+      91
+    ]
+  },
+  "PED00007": {
+    "total": null,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-828065",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 25,
+    "chargebacks_anteriores": 1,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00008": {
+    "total": 249.67,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-884939",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 68,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      90,
+      90,
+      90,
+      91,
+      90,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00009": {
+    "total": 196.25,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 72,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": []
+  },
+  "PED00010": {
+    "total": 279.75,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-477318",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 60,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      90,
+      91,
+      91,
+      91,
+      90
+    ]
+  },
+  "PED00011": {
+    "total": 747.47,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-582210",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 64,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      90,
+      90
+    ]
+  },
+  "PED00012": {
+    "total": 521.26,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-160300",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 25,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      90,
+      91,
+      90,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00013": {
+    "total": 598.02,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": null,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      90,
+      90,
+      90
+    ]
+  },
+  "PED00014": {
+    "total": 786.37,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-459034",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 23,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": []
+  },
+  "PED00015": {
+    "total": 870.64,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-616364",
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 6,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      98,
+      98,
+      70,
+      70,
+      70,
+      95,
+      90,
+      70,
+      70,
+      90,
+      98,
+      90
+    ]
+  },
+  "PED00016": {
+    "total": 764.99,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-874844",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 92,
+    "chargebacks_anteriores": 1,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      91
+    ]
+  },
+  "PED00017": {
+    "total": 377.53,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 4,
+    "chargebacks_anteriores": 1,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      91
+    ]
+  },
+  "PED00018": {
+    "total": 284.41,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-241152",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 32,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      95,
+      90,
+      70,
+      98,
+      90,
+      91,
+      90,
+      70,
+      70
+    ]
+  },
+  "PED00019": {
+    "total": 593.3,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-619775",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": null,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      91,
+      90,
+      90,
+      91,
+      91,
+      91
+    ]
+  },
+  "PED00020": {
+    "total": 297.37,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-705294",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 47,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": []
+  },
+  "PED00021": {
+    "total": 633.0,
+    "reembolsado": 633.0,
+    "data_reembolso": "2026-05-10",
+    "nota_fiscal": "NF-476267",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 32,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      90,
+      91,
+      90
+    ]
+  },
+  "PED00022": {
+    "total": 174.83,
+    "reembolsado": 52.45,
+    "data_reembolso": "2026-05-10",
+    "nota_fiscal": "NF-825483",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 72,
+    "chargebacks_anteriores": 1,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      70
+    ]
+  },
+  "PED00023": {
+    "total": 307.83,
+    "reembolsado": 92.35,
+    "data_reembolso": "2026-05-10",
+    "nota_fiscal": "NF-647357",
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 34,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      70,
+      91,
+      70,
+      91
+    ]
+  },
+  "PED00024": {
+    "total": 35.58,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-830359",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": null,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      90,
+      91,
+      91,
+      90,
+      90,
+      91,
+      91,
+      91,
+      91,
+      90
+    ]
+  },
+  "PED00025": {
+    "total": 392.56,
+    "reembolsado": 392.56,
+    "data_reembolso": "2026-05-10",
+    "nota_fiscal": "NF-400774",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 14,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      95,
+      90,
+      98
+    ]
+  },
+  "PED00026": {
+    "total": 575.99,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 99,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      90,
+      90,
+      91,
+      91,
+      91,
+      90,
+      91,
+      91
+    ]
+  },
+  "PED00027": {
+    "total": 242.6,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-682783",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 74,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      90
+    ]
+  },
+  "PED00028": {
+    "total": 531.03,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 12,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": []
+  },
+  "PED00029": {
+    "total": 149.01,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-780233",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 79,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      90,
+      91,
+      90,
+      90,
+      91,
+      91,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00030": {
+    "total": 638.7,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-148016",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 87,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      91,
+      91,
+      90,
+      91,
+      90,
+      91,
+      90,
+      90,
+      91,
+      90,
+      90,
+      91
+    ]
+  },
+  "PED00031": {
+    "total": 309.44,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-759271",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 55,
+    "chargebacks_anteriores": 1,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      90,
+      90,
+      90
+    ]
+  },
+  "PED00032": {
+    "total": 541.06,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-814114",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 48,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      90,
+      91
+    ]
+  },
+  "PED00033": {
+    "total": 129.32,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-624065",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 65,
+    "chargebacks_anteriores": 2,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      70,
+      90,
+      98,
+      90,
+      98,
+      91,
+      95,
+      91,
+      91,
+      90
+    ]
+  },
+  "PED00034": {
+    "total": 832.52,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-620740",
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 6,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      91,
+      90,
+      91
+    ]
+  },
+  "PED00035": {
+    "total": 182.32,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-907603",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 81,
+    "chargebacks_anteriores": 0,
+    "email": "cliente.silva@exemplo.com",
+    "historico_status": []
+  },
+  "PED00036": {
+    "total": 766.64,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-704005",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 26,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      90,
+      91
+    ]
+  },
+  "PED00037": {
+    "total": 470.95,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-267165",
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": 42,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      91,
+      91,
+      90,
+      90,
+      90,
+      91,
+      90,
+      90,
+      90
+    ]
+  },
+  "PED00038": {
+    "total": 349.59,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-931911",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 99,
+    "chargebacks_anteriores": 0,
+    "email": "maria.souza@exemplo.com",
+    "historico_status": [
+      91,
+      90,
+      91,
+      90,
+      90,
+      91,
+      90,
+      91,
+      90,
+      90
+    ]
+  },
+  "PED00039": {
+    "total": 639.55,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": null,
+    "entregue": false,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Alfa",
+    "eventos_entrega": [
+      "Pedido postado"
+    ],
+    "score_risco": null,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      90,
+      90,
+      91,
+      90,
+      91,
+      90
+    ]
+  },
+  "PED00040": {
+    "total": 209.44,
+    "reembolsado": 0,
+    "data_reembolso": null,
+    "nota_fiscal": "NF-565553",
+    "entregue": true,
+    "endereco": "Rua Exemplo, 123 - São Paulo/SP",
+    "transportadora": "Transportadora Beta",
+    "eventos_entrega": [
+      "Pedido postado",
+      "Em trânsito",
+      "Entregue ao destinatário"
+    ],
+    "score_risco": 88,
+    "chargebacks_anteriores": 0,
+    "email": "x8k2j91@exemplo.com",
+    "historico_status": [
+      91,
+      91,
+      91,
+      91,
+      90,
+      90,
+      91,
+      91,
+      90,
+      91
+    ]
+  }
+}
